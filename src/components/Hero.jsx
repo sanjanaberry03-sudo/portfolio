@@ -1,6 +1,6 @@
 function Hero() {
   return (
-    <section style={styles.hero}>
+    <section id="home" style={styles.hero}>
       <p style={styles.smallText}>WELCOME TO MY PORTFOLIO</p>
 
       <h1>Hello, I'm Sanjana</h1>
@@ -10,11 +10,19 @@ function Hero() {
         Development
       </p>
 
-      <div style={styles.buttons}>
-        <button style={styles.primaryButton}>View Projects</button>
+     <div style={styles.buttons}>
+  <a href="#projects">
+    <button style={styles.primaryButton}>View Projects</button>
+  </a>
 
-        <button style={styles.secondaryButton}>Contact Me</button>
-      </div>
+  <a
+    href="/resume.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <button style={styles.secondaryButton}>View Resume</button>
+  </a>
+</div>
     </section>
   );
 }

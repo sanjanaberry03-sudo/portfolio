@@ -1,12 +1,17 @@
 function About() {
   return (
-    <section style={styles.about}>
+    <section id="about" style={styles.about}>
       <h2>About Me</h2>
 
-      <p>
-        I am an Electronics and Communication Engineering student interested in
-        embedded systems, robotics, and full-stack web development.
-      </p>
+      
+       <p style={styles.text}>
+  I am a final-year Electronics and Communication Engineering student
+  passionate about Embedded Systems, Robotics, and Full Stack Web
+  Development. Currently, I am building a voice-controlled robotic
+  system using ESP32 and Arduino while also exploring React and
+  frontend development through hands-on projects.
+</p>
+      
     </section>
   );
 }
